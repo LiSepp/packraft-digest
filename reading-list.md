@@ -64,6 +64,7 @@
 - [Paddling Magazine：Kanawha Falls 掏空岩绳救后续（2026-11-17）](https://paddlingmag.com/stories/news-events/ropes-rescue-saves-kayaker-kanawha-falls/) ⚠️ — 11-01 救援的后续专稿：同伴在已知掏空裂缝放下绳子仍拉不上来；落水者穿短裤和半干衣，在水中约 1 小时、中度失温。文中对照 2020 年几乎同一处独划被困约 8 小时。新闻转述，不是救援教材。
 - [Seeka Touring：Packrafting solo（独划怎么准备）](https://seekatouring.com/field-notes/solo-packrafting) 🧪⚠️ — 只选已经结伴走过、或明显更容易的水；沿途要能上岸。把出入水点、路线、车辆、船体颜色、回报时间和超时该通知谁交给可靠的人；改线先告知。偏远行程把 PLB／卫星通讯戴在救生衣上，不要放在船头包里。动水落水几乎总是先上岸；没有把握就搬船。厂商缓流教学，不是白水独划手册。
 - [Seeka Touring：Leaving trip intentions（行程报备：预计时间与报警时间）](https://seekatouring.com/field-notes/trip-intentions) ⚠️ — 交给留守的人一份能让陌生人找到你的书面计划。关键是两个时间：预计回来（expected time）和超时就报警（alarm time）；后者是指令，到点未见回报就通知应急部门，不要再多打几通电话观望。写清人员、起终点与停车、车辆、路线与备选撤离、船体／救生衣颜色、通讯器材，并附图。山屋登记本不能代替这份计划；改线有信号先告知，出来第一件事是报平安。厂商教学，紧急电话写的是澳新号码，国内改打本地应急电话。
+- [Seeka Touring：PLBs, satellite messengers and phones（PLB／卫星通讯器／手机）](https://seekatouring.com/field-notes/communication-devices-for-packrafting) ⚠️ — 三件事不要混：PLB 是单向 406 MHz 求救，走国际搜救卫星，无订阅，只在生命或重伤时用，要带 GPS、确认浮力、戴在救生衣上而不是船体或船上的干袋里，按说明书自检，不要用正式警报来试，看电池到期日并到授权点更换；卫星通讯器是双向短信、追踪和 SOS，要订阅和充电，用来把改线、晚点告诉留守的人，避免行程报备变成误报；手机只在有信号时快，防水套夹在救生衣上，先下载离线地图，低温掉电快。有的新机型能在部分国家发卫星紧急信息，出发前用演示模式试清楚，不能默认能用。文中紧急电话是澳大利亚 000、新西兰 111，注册入口是 AMSA／RCCNZ，国内要查本国应急电话和 406 MHz 信标注册，不要照抄。本地有可靠信号的湖，防水套里的手机是底线；走入、过夜或信号不稳加 PLB；行程会改的长途再加卫星通讯器。带了什么写进行程报备。与独划准备、行程报备连读。厂商教学，不是选购清单。
 - [Seeka Touring：Navigation and maps（导航与地图）](https://seekatouring.com/field-notes/packraft-navigation-and-maps) — 坐得低，岸上地标从水上更难看清；沿河道量距离，不要按直线；出发前标好出入水、中途撤离、用于对位的支流／桥／电线，以及已知的堰和峡谷。收船点最容易错过：下水前先从岸上看，记下上游参照；若已经漂过，在第一个安全处上岸，沿公共岸往回走，不要继续往未知下游赌出口。手机离线地形图为主、防水纸图为备份；信标不是地图。河口要把潮汐表算进导航。与行程报备、接驳物流连读。厂商缓流教学，澳新地图和潮汐来源国内要换本地资料。
 - [Wānaka SAR／新西兰警方：Motatapu 峡谷寻获遗体（2026-11-24，packraft 相关搜救）](https://www.police.govt.nz/news/release/body-located-search-missing-man-motatapu-river-wanaka) ⚠️ — 警方 11-25 通报：在 Motatapu River Gorge 一带找到一具遗体，相信是 11-22 被报从 Arrowtown 失踪的 64 岁 Shaun Gilbert；正式辨认当时尚未完成。警方通报未写 packraft，也未公布死因，并请尊重家属隐私。Wānaka SAR／LandSAR 新闻稿称：预计 11-13 开始徒步并 packraft Te Araroa 的 Motatapu 段，11-16 未在 Wānaka 取到预定补给，11-22 才报警；搜救队在河里发现物品，认为显示他在 packraft、接近陡峭峡谷段时遇到困难——这是搜救队的现场判断，不是调查结论。11-26 早间精选漏收。不能套 Mini Shark 或天津一带的河。可与 Seeka 行程报备连读。另见 [Wānaka App](https://wanakaapp.nz/NewsStory/w-naka-sar-specialist-teams-recover-body-from-motatapu-gorge/6b062a9a497031002edc3248)、[Scoop 新闻稿](https://dunedin.scoop.co.nz/?p=42461)。
 
@@ -236,6 +237,7 @@
 - [rivermap](https://rivermap.org/map/) — 欧洲河流地图 + 实时水位，地图界面直观。
 - [维基百科：国际河流难度分级](https://en.wikipedia.org/wiki/International_scale_of_river_difficulty) — I–VI 级的定义，读河段攻略前先搞懂。
 - [Seeka Touring：Reading a weather forecast for paddling（读天气预报）](https://seekatouring.com/field-notes/weather-forecasts-for-paddlers) 🧪 — 逐小时平均风／阵风／风向／锋面时刻／上游降雨／预警；离岸风最危险；km/h 与节换算；天气要和水位站一起看。与 Packrafting in wind 成对。
+- [Seeka Touring：Packrafting through the seasons（按季节计划：融雪会白天涨水，衣服按落水穿）](https://seekatouring.com/field-notes/packrafting-through-the-seasons) 🧪⚠️ — 澳新季节导览。可带走的是每季都做的检查：上游雨和当前水位、不要只看气温还要看风、水温以及按落水穿、园区道路是否关闭、天黑前能否收船、穿着救生衣并做行程报备。融雪补给的河会随着白天阳光晒雪而涨，早上先看水位，下午再看一眼；与 ClearGauge 融雪河日变化连读。表格按南澳／北澳／新西兰，月份不能套到天津（南半球的夏是华北的冬）。林火封园、北澳鳄鱼、新西兰沙蝇是当地情况；「冬天降雨把浅滩变成能漂的河」不能译成 Mini Shark 可划流量。厂商教学。
 
 ## 九、社区与论坛
 
@@ -253,14 +255,14 @@
 | 类别 | 条目数 |
 |---|---|
 | 一、组织与协会 | 10 |
-| 二、安全与救援 | 37 |
+| 二、安全与救援 | 38 |
 | 三、课程与学校 | 6 |
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
 | 六、读水与水流力学 / 物理 | 46 |
 | 七、装备评测与知识 | 43 |
-| 八、河流信息与水位工具 | 13 |
+| 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **185** |
+| **合计** | **187** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
