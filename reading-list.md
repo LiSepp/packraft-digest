@@ -68,6 +68,8 @@
 - [Seeka Touring：Navigation and maps（导航与地图）](https://seekatouring.com/field-notes/packraft-navigation-and-maps) — 坐得低，岸上地标从水上更难看清；沿河道量距离，不要按直线；出发前标好出入水、中途撤离、用于对位的支流／桥／电线，以及已知的堰和峡谷。收船点最容易错过：下水前先从岸上看，记下上游参照；若已经漂过，在第一个安全处上岸，沿公共岸往回走，不要继续往未知下游赌出口。手机离线地形图为主、防水纸图为备份；信标不是地图。河口要把潮汐表算进导航。与行程报备、接驳物流连读。厂商缓流教学，澳新地图和潮汐来源国内要换本地资料。
 - [Wānaka SAR／新西兰警方：Motatapu 峡谷寻获遗体（2026-11-24，packraft 相关搜救）](https://www.police.govt.nz/news/release/body-located-search-missing-man-motatapu-river-wanaka) ⚠️ — 警方 11-25 通报：在 Motatapu River Gorge 一带找到一具遗体，相信是 11-22 被报从 Arrowtown 失踪的 64 岁 Shaun Gilbert；正式辨认当时尚未完成。警方通报未写 packraft，也未公布死因，并请尊重家属隐私。Wānaka SAR／LandSAR 新闻稿称：预计 11-13 开始徒步并 packraft Te Araroa 的 Motatapu 段，11-16 未在 Wānaka 取到预定补给，11-22 才报警；搜救队在河里发现物品，认为显示他在 packraft、接近陡峭峡谷段时遇到困难——这是搜救队的现场判断，不是调查结论。11-26 早间精选漏收。不能套 Mini Shark 或天津一带的河。可与 Seeka 行程报备连读。另见 [Wānaka App](https://wanakaapp.nz/NewsStory/w-naka-sar-specialist-teams-recover-body-from-motatapu-gorge/6b062a9a497031002edc3248)、[Scoop 新闻稿](https://dunedin.scoop.co.nz/?p=42461)。
 
+- [Seeka Touring：A first aid kit for packraft trips（packraft 急救包）](https://seekatouring.com/field-notes/packraft-first-aid-kit) ⚠️ — 包只是工具，先上课（偏远行程瞄准 wilderness／remote first aid），心肺复苏要定期复习。急救包要防水、颜色醒目、每次放同一处且在船上能拿到。核心和徒步包差不多（伤口护理、加压绷带、三角巾、冲洗、剪刀镊子、手套、水疱、应急保温毯）；划船再加：备用保暖层／帽子／热饮（冷天给湿透的人升温本身就是急救）、防晒、额外肌贴，以及用泡沫垫和三角巾临时做夹板的办法。个人药品自己带并告诉同伴位置。急救是在买时间，真正结束险情要靠呼救：偏远带 PLB／卫星通讯器，并做行程报备。每次出发前检查消耗件、有效期和防水袋是否密封。厂商教学，不是医疗指南或购物清单；文中蛇伤加压包扎（pressure immobilisation）和海蜇是澳洲做法，国内毒蛇和海洋生物处理要按本国急救课，不要照抄。与行程报备、通讯设备、冷水划行连读。
+
 
 ## 三、课程与学校
 
@@ -255,7 +257,7 @@
 | 类别 | 条目数 |
 |---|---|
 | 一、组织与协会 | 10 |
-| 二、安全与救援 | 38 |
+| 二、安全与救援 | 39 |
 | 三、课程与学校 | 6 |
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
@@ -263,6 +265,6 @@
 | 七、装备评测与知识 | 43 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **187** |
+| **合计** | **188** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
