@@ -188,6 +188,7 @@
 - [Seeka Touring：Packraft weight explained（重量从哪来）](https://seekatouring.com/field-notes/packraft-weight-explained) 🧪 — 水上几乎无感、背上每克都算；尺寸／丹尼／地板／喷裙／拉链的取舍；匹配最常走的行程类型。
 
 - [Seeka Touring：Overnight packrafting（过夜与满载配平）](https://seekatouring.com/field-notes/overnight-packrafting) 🧪 — 营地重量低位绑船头；满载循迹变直、转弯变钝；座位后堆货抬船头增受风；自排水船大包用干袋上船头；按「一定会湿」打包。厂商教学，非 Mini Shark 满载实测。
+- [Seeka Touring：Dry bags for packrafting（干袋：自排水艇会湿，船头配重有助于循迹）](https://seekatouring.com/field-notes/dry-bags-for-packrafting) 🧪 — 自排水艇浮着人，并不等于装备是干的。按用途分袋：约 2–5 L 小袋夹在船内或救生衣口袋，约 10–20 L 中袋放座位后或两腿之间，约 30 L 以上的大袋或背包内衬绑船头。卷口先挤气、至少折三道并扣紧，卷口朝上或侧放，不要压在船底水里；挡得住泼溅和一次翻船，不是按长时间浸泡设计的，羽绒睡袋要袋套袋。大件低位、居中绑船头，既给腿腾出空间，船头配重也有助于循迹；堆高会受风，侧倾时更沉。用两条固定带，划约十分钟后再收紧，余带收好防缠绕，并确认还能用到抓手。信标戴在人身上，不要放在船头袋子里。厂商教学，不是购物清单，也不是 Mini Shark 满载实测。与 Overnight packrafting、通讯设备连读。
 - [Seeka Touring：Packraft vs inflatable kayak](https://seekatouring.com/field-notes/packraft-vs-inflatable-kayak) 🧪 — 短圆管好转向进洄水，长窄充气皮艇滑行／循迹更好；重量决定走水还是开车到坡道。船体对照，非水池数据。
 - [Seeka Touring：How to inflate a packraft（充气与温压）](https://seekatouring.com/field-notes/how-to-inflate-a-packraft) 🧪 — 气袋＋嘴吹；管壁按得动即可勿篮球硬；岸晒热胀、下水冷缩需补气；在下水点再查硬度。
 - [Seeka Touring：Packraft vs SUP](https://seekatouring.com/field-notes/packraft-vs-sup) 🧪 — 坐姿重心近水面 vs 站姿受风如帆；碎浪稳性与冷水落水次数的直观对照。厂商对照，非稳性曲线实测。
@@ -262,9 +263,9 @@
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
 | 六、读水与水流力学 / 物理 | 46 |
-| 七、装备评测与知识 | 43 |
+| 七、装备评测与知识 | 44 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **188** |
+| **合计** | **189** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
