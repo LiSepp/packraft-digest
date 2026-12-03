@@ -82,6 +82,7 @@
 - [California Packrafting：The Packraft Learning Curve（为什么要去上硬壳课）](https://californiapackrafting.com/the-packraft-learning-curve-and-the-case-for-kayaking-instruction/) 🧪 — 硬壳前端陡、packraft 前端平但进阶墙更高；棱边与桨法反馈如何带回 packraft。
 - [Seeka Touring：Where to learn packraft skills（去哪里学技术）](https://seekatouring.com/field-notes/learning-packraft-skills) 🧪 — 先找俱乐部（去之前问清是否接受 packraft），再上有顺序的课（桨法→自救→动水）；开始经常划动水前，值得先上急流救援课和急救课。平水可自己短时重复：直线划且船头不乱摆、扫桨转向、顶风／侧风、湿出舱和爬回船上、装载后调纵倾。动水最好有经验的人在旁边；白水是另一门功课，按级别上课，不要自己在急流里试。厂商缓流教学；文中俱乐部体系是澳大利亚的，国内要换本地渠道。
 
+- [Packrafting Queenstown：The Digital Scout（免费 17 页行程规划练习册）](https://packraftingqueenstown.com/the-digital-scout-a-free-trip-planning-tool-for-packrafters/) 🧪⚠️ — 介绍文章（2026-11-27）把出发前用地图、卫星影像和水位站把河「想清楚」称为 Landscape Thinking，并提供一本可填写／可打印的 17 页练习册，宣称适用于世界各地。作者写，社区里已有险情和死亡事故看起来和规划不足有关，所以把这套问题清单免费公开。练习册借雪崩培训的操作心态（文中列举 assessment、stepping out、status quo、stepping back、entrenchment、open season，归功于 Roger Atkins），用来区分「出去探」还是「对将遇到的东西已有相当把握」。文中强调级别本身说明不了多少：连续浪还是潭—跌水、基岩还是漂石、开阔河谷还是承诺感强的峡谷、能否侦察／绕行／走回去、流域对降雨有多敏感，都更有用。很大一部分写同行的人：四个人可能对成功的一天有四种想法，最好在出发前对齐。概述会经过天气、水文、地质、地形、预期危险、队伍能力、人为因素、应急和装备，并追问对信息有多有把握。不必填满每一格；不能代替训练、经验和现场判断。本条依据介绍文章，未打开练习册文件本身。新西兰工具和例子不能照搬，国内水位仍看水利部等地资料。与行程报备、水位站、读天气预报连读。
 
 ## 四、书籍
 
@@ -261,13 +262,13 @@
 |---|---|
 | 一、组织与协会 | 10 |
 | 二、安全与救援 | 40 |
-| 三、课程与学校 | 6 |
+| 三、课程与学校 | 7 |
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
 | 六、读水与水流力学 / 物理 | 46 |
 | 七、装备评测与知识 | 44 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **190** |
+| **合计** | **191** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
