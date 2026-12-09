@@ -169,6 +169,7 @@
 - [Seeka Touring：Estuaries and tides（河口与潮汐）](https://seekatouring.com/field-notes/packrafting-estuaries-and-tides) 🧪 — 先潮表后地图；河口内潮时滞后；涨上退回或步行上游再借退潮；平潮过窄槽；低潮前找主槽防搁滩。感潮河段可参考（换本地潮汐表）。
 - [Seeka Touring：Packraft trim and seating（纵倾与坐姿）](https://seekatouring.com/field-notes/packraft-trim-and-seating) 🧪 — 短船体人占大部分重量：坐太后船头翘起受风漂、偏航；目标水平或船头略低。重而密的放低放中，轻而蓬的绑船头且压低（高堆像帆）；顶风船头略低、动水重心居中；左右失衡会持续偏向重侧；每次下水五分钟岸边检查。与 Packrafting in wind 连读。
 - [r/Kayaking：Paddling without footrests?（不装脚撑能不能划）](https://www.reddit.com/r/Kayaking/comments/1y01deg/paddling_without_footrests/) 🧪 — 2026-11-19。14 英尺海艇、格陵兰桨的讨论：多数意见认为脚、膝、髋三点接触才能把船「穿在身上」，用于扭矩、倾艇、撑桨和翻滚；平水轻松划可以凑合。替代是泡沫脚墙／隔舱脚撑，不一定是踏板。少数认为髋膝连接已够。硬壳经验，不能直接翻译成 packraft 必须加脚撑；可与 Seeka 纵倾（脚顶前方地板或船管）对照。
+- [DIY Packraft：Tracking, or Directional Stability（循迹性／航向稳定性）](https://www.diypackraft.com/faq/tracking-or-directional-stability/) 🧪 — 专门讲 packraft 为什么一划就打转：短、宽、平底、超轻、无龙骨／尾鳍，加上人和装备约占水上总重 97% 且坐位偏后，重心靠近甚至落后于几何中心，像「倒着扔的飞镖」，一停桨就偏航。对策是把装备往船头放、起步用短促快节奏左右交替划、正桨在髋部旁出水不要拖到身后、用左右桨力微调航向；尾鳍放在重心下方几乎无效，要尽量靠船尾。作者的定性解释，不是实测；页面图片路径显示约 2018 年，属存量旧文补录。
 - [Seeka Touring：A packrafting glossary（packraft 词汇表）](https://seekatouring.com/field-notes/packrafting-glossary) 🧪 — 2026-11-26。对照船体（hull／tubes／floor、自排水与喷裙）、纵倾与干舷（trim／freeboard）、读水（洄水线、摆渡、tongue、滤网），以及 Grade（河道等级）和 Level（当天水位）的区别：等级会随水位改写。厂商词表，不是教科书；Seeka 的管布规格和型号不要套到 Mini Shark 上。对 packraft-physics 中文用语对照有用。
 
 
@@ -270,10 +271,10 @@
 | 三、课程与学校 | 7 |
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
-| 六、读水与水流力学 / 物理 | 46 |
+| 六、读水与水流力学 / 物理 | 47 |
 | 七、装备评测与知识 | 45 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **194** |
+| **合计** | **195** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
