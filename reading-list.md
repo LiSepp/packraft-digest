@@ -71,6 +71,7 @@
 - [Seeka Touring：PLBs, satellite messengers and phones（PLB／卫星通讯器／手机）](https://seekatouring.com/field-notes/communication-devices-for-packrafting) ⚠️ — 三件事不要混：PLB 是单向 406 MHz 求救，走国际搜救卫星，无订阅，只在生命或重伤时用，要带 GPS、确认浮力、戴在救生衣上而不是船体或船上的干袋里，按说明书自检，不要用正式警报来试，看电池到期日并到授权点更换；卫星通讯器是双向短信、追踪和 SOS，要订阅和充电，用来把改线、晚点告诉留守的人，避免行程报备变成误报；手机只在有信号时快，防水套夹在救生衣上，先下载离线地图，低温掉电快。有的新机型能在部分国家发卫星紧急信息，出发前用演示模式试清楚，不能默认能用。文中紧急电话是澳大利亚 000、新西兰 111，注册入口是 AMSA／RCCNZ，国内要查本国应急电话和 406 MHz 信标注册，不要照抄。本地有可靠信号的湖，防水套里的手机是底线；走入、过夜或信号不稳加 PLB；行程会改的长途再加卫星通讯器。带了什么写进行程报备。与独划准备、行程报备连读。厂商教学，不是选购清单。
 - [Seeka Touring：Navigation and maps（导航与地图）](https://seekatouring.com/field-notes/packraft-navigation-and-maps) — 坐得低，岸上地标从水上更难看清；沿河道量距离，不要按直线；出发前标好出入水、中途撤离、用于对位的支流／桥／电线，以及已知的堰和峡谷。收船点最容易错过：下水前先从岸上看，记下上游参照；若已经漂过，在第一个安全处上岸，沿公共岸往回走，不要继续往未知下游赌出口。手机离线地形图为主、防水纸图为备份；信标不是地图。河口要把潮汐表算进导航。与行程报备、接驳物流连读。厂商缓流教学，澳新地图和潮汐来源国内要换本地资料。
 - [Wānaka SAR／新西兰警方：Motatapu 峡谷寻获遗体（2026-11-24，packraft 相关搜救）](https://www.police.govt.nz/news/release/body-located-search-missing-man-motatapu-river-wanaka) ⚠️ — 警方 11-25 通报：在 Motatapu River Gorge 一带找到一具遗体，相信是 11-22 被报从 Arrowtown 失踪的 64 岁 Shaun Gilbert；正式辨认当时尚未完成。警方通报未写 packraft，也未公布死因，并请尊重家属隐私。Wānaka SAR／LandSAR 新闻稿称：预计 11-13 开始徒步并 packraft Te Araroa 的 Motatapu 段，11-16 未在 Wānaka 取到预定补给，11-22 才报警；搜救队在河里发现物品，认为显示他在 packraft、接近陡峭峡谷段时遇到困难——这是搜救队的现场判断，不是调查结论。11-26 早间精选漏收。不能套 Mini Shark 或天津一带的河。可与 Seeka 行程报备连读。另见 [Wānaka App](https://wanakaapp.nz/NewsStory/w-naka-sar-specialist-teams-recover-body-from-motatapu-gorge/6b062a9a497031002edc3248)、[Scoop 新闻稿](https://dunedin.scoop.co.nz/?p=42461)。
+- [RNZ／NZ Herald：Kaikōura 河流 packraft 进入开阔海面溺亡，验尸官结论（事件 2024-08-29/30，结论 2026-12 公开）](https://www.rnz.co.nz/news/crime-and-justice/3129978/eloi-rondel-may-have-had-seizure-before-drowning-near-kaikoura-coroner-says) 🧪⚠️ — 28 岁法国人 Eloi Rondel 驾河流 packraft 进入开阔海面后溺亡。NZ Herald 转述 Maritime New Zealand：GoPro 显示右手桨叶装反，可能使船有向右偏的倾向（海事部门评估，非定论）；船外形不流线、很轻，大风中难维持方向，人落水后船可能被吹离。当天风速从 6 节增大到午后阵风 44 节（RNZ）。救生衣是遮蔽水域用的浮力背心，没有把行程告诉岸上任何人。死因没有定论：RNZ 写验尸官认为可能因未诊断的淋巴瘤癫痫发作；NZ Herald 写验尸官认为很可能在努力划回岸边时因寒冷和疲劳不支。媒体转述，未读结论原文；不能套天津的河。另见 [NZ Herald](https://www.nzherald.co.nz/nz/eloi-rondel-drowning-coroner-unable-to-explain-how-he-ended-up-in-the-water/NRMBSYXMK5CJ3A3OC46T2WIETI/)。
 
 - [Seeka Touring：A first aid kit for packraft trips（packraft 急救包）](https://seekatouring.com/field-notes/packraft-first-aid-kit) ⚠️ — 包只是工具，先上课（偏远行程瞄准 wilderness／remote first aid），心肺复苏要定期复习。急救包要防水、颜色醒目、每次放同一处且在船上能拿到。核心和徒步包差不多（伤口护理、加压绷带、三角巾、冲洗、剪刀镊子、手套、水疱、应急保温毯）；划船再加：备用保暖层／帽子／热饮（冷天给湿透的人升温本身就是急救）、防晒、额外肌贴，以及用泡沫垫和三角巾临时做夹板的办法。个人药品自己带并告诉同伴位置。急救是在买时间，真正结束险情要靠呼救：偏远带 PLB／卫星通讯器，并做行程报备。每次出发前检查消耗件、有效期和防水袋是否密封。厂商教学，不是医疗指南或购物清单；文中蛇伤加压包扎（pressure immobilisation）和海蜇是澳洲做法，国内毒蛇和海洋生物处理要按本国急救课，不要照抄。与行程报备、通讯设备、冷水划行连读。
 
@@ -170,6 +171,7 @@
 - [Seeka Touring：Packraft trim and seating（纵倾与坐姿）](https://seekatouring.com/field-notes/packraft-trim-and-seating) 🧪 — 短船体人占大部分重量：坐太后船头翘起受风漂、偏航；目标水平或船头略低。重而密的放低放中，轻而蓬的绑船头且压低（高堆像帆）；顶风船头略低、动水重心居中；左右失衡会持续偏向重侧；每次下水五分钟岸边检查。与 Packrafting in wind 连读。
 - [r/Kayaking：Paddling without footrests?（不装脚撑能不能划）](https://www.reddit.com/r/Kayaking/comments/1y01deg/paddling_without_footrests/) 🧪 — 2026-11-19。14 英尺海艇、格陵兰桨的讨论：多数意见认为脚、膝、髋三点接触才能把船「穿在身上」，用于扭矩、倾艇、撑桨和翻滚；平水轻松划可以凑合。替代是泡沫脚墙／隔舱脚撑，不一定是踏板。少数认为髋膝连接已够。硬壳经验，不能直接翻译成 packraft 必须加脚撑；可与 Seeka 纵倾（脚顶前方地板或船管）对照。
 - [DIY Packraft：Tracking, or Directional Stability（循迹性／航向稳定性）](https://www.diypackraft.com/faq/tracking-or-directional-stability/) 🧪 — 专门讲 packraft 为什么一划就打转：短、宽、平底、超轻、无龙骨／尾鳍，加上人和装备约占水上总重 97% 且坐位偏后，重心靠近甚至落后于几何中心，像「倒着扔的飞镖」，一停桨就偏航。对策是把装备往船头放、起步用短促快节奏左右交替划、正桨在髋部旁出水不要拖到身后、用左右桨力微调航向；尾鳍放在重心下方几乎无效，要尽量靠船尾。作者的定性解释，不是实测；页面图片路径显示约 2018 年，属存量旧文补录。
+- [r/whitewater：Help me understand some whitewater strokes（前进动量、转向力臂、Duffek，2026-12-09）](https://www.reddit.com/r/whitewater/comments/1ygkw0f/help_me_understand_some_whitewater_strokes/) 🧪 — 新手问原地转 vs 压边刻弯、倒划转向是否丢控制、平水练什么。最高赞评论：前进桨竖直贴船，转向桨水平绕船画大弧，桨叶离中线越远转向力矩越大。相对速度：多数评论认为船比水流慢时水流影响更大；有人认为倒摆渡时慢也能有控制。Duffek 被比作龙骨；draw 是结束转向的桨，发起靠 sweep 和压边。硬壳艇讨论，论坛个人经验，帖内视频未看，不能直接当 Mini Shark 转向教程。
 - [Seeka Touring：A packrafting glossary（packraft 词汇表）](https://seekatouring.com/field-notes/packrafting-glossary) 🧪 — 2026-11-26。对照船体（hull／tubes／floor、自排水与喷裙）、纵倾与干舷（trim／freeboard）、读水（洄水线、摆渡、tongue、滤网），以及 Grade（河道等级）和 Level（当天水位）的区别：等级会随水位改写。厂商词表，不是教科书；Seeka 的管布规格和型号不要套到 Mini Shark 上。对 packraft-physics 中文用语对照有用。
 
 
@@ -267,14 +269,14 @@
 | 类别 | 条目数 |
 |---|---|
 | 一、组织与协会 | 10 |
-| 二、安全与救援 | 42 |
+| 二、安全与救援 | 43 |
 | 三、课程与学校 | 7 |
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
-| 六、读水与水流力学 / 物理 | 47 |
+| 六、读水与水流力学 / 物理 | 48 |
 | 七、装备评测与知识 | 45 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **195** |
+| **合计** | **197** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
