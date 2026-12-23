@@ -181,6 +181,7 @@
 - [Micro Rafting：Mini Shark](https://www.microrafting.com/products/mini-shark) — 经销商页，标注适用 II 到 IV 级激流，有完整规格表和配件重量，可以和官方参数对照。
 - [DIY Packraft：How to Choose a Packraft](https://www.diypackraft.com/faq/choosing-a-packraft-not-just-diy/) 🧪 — 选船清单：座位高度与划桨姿势、船管直径/座舱宽度如何放大正桨扭矩（偏航）、翘度与航速、自排水 vs 喷裙；对照 Mini Shark 窄管很有用。
 - [Alpacka Raft](https://alpackaraft.com/) — 行业标杆品牌，产品页和指南适合拿来横向对比船型（船管直径、尾部形状、货舱拉链）。
+- [Packraft Europe：Alpacka Hull Designs（Alpacka 船型设计）](https://packrafteurope.com/pages/alpacka-hull-designs) 🧪 — 2026-12-23 由 [r/packrafting 双人艇选购帖](https://www.reddit.com/r/packrafting/comments/1yrd38p/help_to_select_tandem_packraft/)的评论带出。经销商页面，介绍 Alpacka 三类船体：Classic（Caribou、Scout）重轻量和好收纳，延长船尾用来改善循迹和平衡；Rally（Expedition、Gnarwhal）船尾是带中间板的专利设计，船首更长、翘度更大，厂商说这样转弯半径更小，更利于破浪和切洄水线；Cargo（Mule、Forager、Rendezvous）船尾同样是中间板设计，船首是 Late Rise Bow，厂商说载重时更稳、更容易保持平衡。页面主张不要只按船管直径区分船体，要把外形、管径、翘度、长度和宽度一起看。注意页面前后说法不一致：Classic 一段先说 Caribou 船首略有翘度，后面又说 Caribou 用 Late Rise Bow。这是厂商的定性设计说明，不是实测，型号和尺寸针对 Alpacka，不能套到 MRS Mini Shark。
 - [Kokopelli Packrafts](https://kokopelli.com/pages/packrafts) — 另一大品牌，有[型号对比表](https://kokopelli.com/pages/comparison-chart)。
 - [NRS Learn（NRS 学习中心）](https://www.nrs.com/learn/) — 大型划船装备商的知识库：干衣、PFD、救援装备怎么选、怎么用。
 - [Paddling Magazine：Best Life Jackets For 2026（救生衣选购总览）](https://paddlingmag.com/gear/pfds/best-life-jackets/) — 实测约 39 款后的年度榜：综合 NRS Ninja、激流首选 Kokatat HustleR / Astral GreenJacket、预算款 Onyx MoveVent 等；提醒试穿合身、激流用低轮廓泡沫救生衣而非休闲网背款。和「PFD 认证测试」长文互补（一篇讲怎么测，一篇讲怎么选）。
@@ -274,9 +275,9 @@
 | 四、书籍 | 3 |
 | 五、视频频道和教程 | 20 |
 | 六、读水与水流力学 / 物理 | 48 |
-| 七、装备评测与知识 | 45 |
+| 七、装备评测与知识 | 46 |
 | 八、河流信息与水位工具 | 14 |
 | 九、社区与论坛 | 7 |
-| **合计** | **197** |
+| **合计** | **198** |
 
 > 已知缺口：天津/华北本地的 packraft 俱乐部或社群暂时没查到能公开确认的网站；之后在 B 站、小红书等平台上找到靠谱的再补。
